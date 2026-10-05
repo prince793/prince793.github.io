@@ -90,6 +90,15 @@
     .stat-num { font-family: 'Syne', sans-serif; font-size: 2rem; font-weight: 800; color: var(--blue); line-height: 1; margin-bottom: 0.25rem; }
     .stat-label { font-size: 0.8rem; color: var(--muted); }
 
+    /* ABOUT PHOTO */
+    .about-visual { display: flex; flex-direction: column; gap: 1.25rem; }
+    .about-photo-wrap { position: relative; border-radius: 20px; padding: 3px; background: linear-gradient(135deg, var(--blue), var(--cyan) 55%, transparent 100%); box-shadow: 0 20px 60px rgba(79,142,247,0.18); }
+    .about-photo-wrap::before { content: ''; position: absolute; top: -14px; right: -14px; width: 90px; height: 90px; border-top: 2px solid var(--cyan); border-right: 2px solid var(--cyan); border-radius: 0 20px 0 0; opacity: 0.6; pointer-events: none; }
+    .about-photo-wrap::after { content: ''; position: absolute; bottom: -14px; left: -14px; width: 90px; height: 90px; border-bottom: 2px solid var(--blue); border-left: 2px solid var(--blue); border-radius: 0 0 0 20px; opacity: 0.6; pointer-events: none; }
+    .about-photo { display: block; width: 100%; height: auto; aspect-ratio: 694 / 571; object-fit: cover; object-position: center top; border-radius: 18px; background: var(--card); }
+    .photo-chip { position: absolute; left: 1rem; bottom: 1rem; display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.45rem 0.9rem; background: rgba(10,10,15,0.78); backdrop-filter: blur(10px); border: 1px solid rgba(79,142,247,0.35); border-radius: 100px; font-size: 0.75rem; font-weight: 500; color: var(--text); }
+    .photo-chip::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #34D399; box-shadow: 0 0 8px #34D399; animation: pulse 2s infinite; }
+
     /* SKILLS */
     .skills-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
     .skill-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; transition: border-color 0.2s, transform 0.2s; }
@@ -213,14 +222,18 @@
       <div class="section-label">About Me</div>
       <h2 class="section-title">Developer with<br/>a purpose.</h2>
       <p>I'm a 21-year-old developer from Flores, Umingan, Pangasinan, Philippines. I study Bachelor of Science in Information Technology at the <strong>University of Eastern Pangasinan</strong>.</p>
-      <p>I build <strong>full-stack web applications</strong> that solve real problems — from booking systems and e-commerce stores to grade management systems. Every project I ship is production-quality with clean code and professional UI.</p>
-      <p>I'm also part of a team building <strong>SignSync</strong> — an IoT sign language-to-speech translator aimed at bridging communication for the hearing-impaired community.</p>
+      <p>I build <strong>full-stack web applications</strong> that solve real problems from booking systems and e-commerce stores to grade management systems. Every project I ship is production-quality with clean code and professional UI.</p>
+      <p>I'm also part of a team building <strong>SignSync</strong> an IoT sign language-to-speech translator aimed at bridging communication for the hearing-impaired community.</p>
       <div class="hero-btns" style="margin-top:2rem;">
         <a href="https://mail.google.com/mail/?view=cm&to=princeedriancasem@gmail.com&su=Hiring Inquiry" class="btn btn-primary">Hire Me</a>
         <a href="https://github.com/prince793" target="_blank" class="btn btn-ghost">GitHub Profile</a>
       </div>
     </div>
-    <div class="fade-up">
+    <div class="about-visual fade-up">
+      <div class="about-photo-wrap">
+        <img src="prince-edrian.webp" alt="Prince Edrian Casem sitting on a chair under a covered walkway" class="about-photo" width="694" height="571" loading="lazy">
+        <span class="photo-chip">Available for Internship</span>
+      </div>
       <div class="about-stats">
         <div class="stat-box"><div class="stat-num">3</div><div class="stat-label">Full-Stack Projects</div></div>
         <div class="stat-box"><div class="stat-num">4th</div><div class="stat-label">Year BSIT Student</div></div>
