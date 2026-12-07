@@ -3,18 +3,27 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Prince Edrian Casem | Full-Stack Developer</title>
+  <title>Prince Edrian Casem | Vibecoder & Web Developer</title>
 
   <!-- SEO Meta Tags -->
-<meta name="description" content="Portfolio of Prince Edrian Casem, a Full-Stack Web Developer & 4th-year BSIT student from Pangasinan, Philippines specializing in PHP, Laravel, and MySQL." />
-<meta name="keywords" content="Prince Edrian Casem, Prince Edrian P. Casem, Full-Stack Developer Pangasinan, Laravel Developer Philippines, Web Developer Umingan, SignSync" />
+<meta name="description" content="Portfolio of Prince Edrian Casem, a vibecoder & 4th-year BSIT student from Pangasinan, Philippines who builds PHP, Laravel, and MySQL web apps by vibecoding with AI." />
+<meta name="keywords" content="Prince Edrian Casem, Prince Edrian P. Casem, Vibecoder Philippines, AI-assisted developer, Full-Stack Developer Pangasinan, Laravel Developer Philippines, Web Developer Umingan, SignSync" />
 <meta name="author" content="Prince Edrian Casem" />
 
 <!-- Open Graph tags for neat preview cards when sharing links on Facebook/LinkedIn -->
-<meta property="og:title" content="Prince Edrian Casem | Full-Stack Developer" />
-<meta property="og:description" content="Full-Stack Web Applications built with PHP, Laravel & MySQL." />
+<meta property="og:title" content="Prince Edrian Casem | Vibecoder & Web Developer" />
+<meta property="og:description" content="Web and mobile apps vibecoded with AI using PHP, Laravel, MySQL, Flutter & Firebase." />
 <meta property="og:url" content="https://prince793.github.io/" />
 <meta property="og:type" content="website" />
+<meta property="og:image" content="https://prince793.github.io/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Prince Edrian Casem | Vibecoder & Web Developer" />
+<meta name="twitter:description" content="Web and mobile apps vibecoded with AI using PHP, Laravel, MySQL, Flutter & Firebase." />
+<meta name="twitter:image" content="https://prince793.github.io/og-image.jpg" />
+<meta name="theme-color" content="#0A0A0F" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230A0A0F'/%3E%3Ctext x='50' y='64' font-family='Arial,sans-serif' font-weight='800' font-size='46' text-anchor='middle' fill='%234F8EF7'%3EPE%3C/text%3E%3C/svg%3E" />
 
 
    <meta name="google-site-verification" content="rPnfeTQDkWczCtzVs09fWTQLU8gJKNRHphtnYJI37J0" />
@@ -51,7 +60,7 @@
     .nav-links a:hover { color: var(--text); }
 
     /* HERO */
-    #hero { min-height: 100vh; display: flex; align-items: center; padding: 0 4rem; position: relative; overflow: hidden; }
+    #hero { min-height: 100vh; display: flex; align-items: center; padding: 8rem 4rem 6rem; position: relative; overflow: hidden; }
     .hero-bg { position: absolute; inset: 0; background: radial-gradient(ellipse 80% 60% at 60% 40%, rgba(79,142,247,0.08) 0%, transparent 70%), radial-gradient(ellipse 40% 40% at 80% 80%, rgba(6,182,212,0.05) 0%, transparent 70%); pointer-events: none; }
     .hero-grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(79,142,247,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(79,142,247,0.03) 1px, transparent 1px); background-size: 60px 60px; pointer-events: none; }
     .hero-content { position: relative; z-index: 2; display: flex; flex-direction: column; }
@@ -103,6 +112,9 @@
     .skills-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
     .skill-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; transition: border-color 0.2s, transform 0.2s; }
     .skill-card:hover { border-color: var(--blue); transform: translateY(-3px); }
+    .skill-featured { grid-column: 1 / -1; display: grid; grid-template-columns: auto 1fr; column-gap: 1.25rem; align-items: center; border-color: rgba(6,182,212,0.35); background: linear-gradient(135deg, rgba(6,182,212,0.07), var(--card)); }
+    .skill-featured .skill-icon { grid-row: 1 / span 3; margin: 0; font-size: 2.4rem; }
+    .skill-featured .skill-bar { margin-top: 0.5rem; }
     .skill-icon { font-size: 1.8rem; display: block; margin-bottom: 0.75rem; }
     .skill-name { font-weight: 600; font-size: 0.9rem; margin-bottom: 0.25rem; }
     .skill-level { font-size: 0.75rem; color: var(--muted); }
@@ -131,6 +143,43 @@
     .project-link:hover { border-color: var(--blue); color: var(--blue); }
     .wip-badge { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.7rem; padding: 0.2rem 0.65rem; background: rgba(251,191,36,0.1); border: 1px solid rgba(251,191,36,0.3); color: #FBBF24; border-radius: 100px; font-weight: 500; margin-bottom: 0.75rem; }
 
+    .skill-pill { display: inline-block; margin-top: 0.75rem; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; padding: 0.2rem 0.65rem; border-radius: 100px; border: 1px solid transparent; width: fit-content; }
+    .pill-daily { background: rgba(52,211,153,0.1); color: #34D399; border-color: rgba(52,211,153,0.3); }
+    .pill-comfy { background: rgba(79,142,247,0.1); color: var(--blue); border-color: rgba(79,142,247,0.3); }
+    .pill-learn { background: rgba(251,191,36,0.1); color: #FBBF24; border-color: rgba(251,191,36,0.3); }
+    .skill-featured .skill-pill { margin-top: 0.5rem; }
+    .project-shot { position: relative; display: block; width: 100%; height: 280px; overflow: hidden; cursor: zoom-in; background: var(--card); border: 0; padding: 0; }
+    .project-card.featured .project-shot { height: 100%; min-height: 280px; }
+    .project-shot img { width: 100%; height: 100%; object-fit: cover; object-position: top left; display: block; transition: transform 0.5s ease; }
+    .project-card:hover .project-shot img { transform: scale(1.03); }
+    .project-shot::after { content: '🔍 Click to enlarge'; position: absolute; right: 0.75rem; bottom: 0.75rem; font-size: 0.7rem; padding: 0.3rem 0.7rem; border-radius: 100px; background: rgba(10,10,15,0.75); backdrop-filter: blur(8px); border: 1px solid var(--border); color: var(--text); opacity: 0; transition: opacity 0.2s; pointer-events: none; }
+    .project-shot:hover::after, .project-shot:focus-visible::after { opacity: 1; }
+    button.project-link { background: transparent; cursor: pointer; font-family: 'Inter', sans-serif; }
+    .lightbox { position: fixed; inset: 0; z-index: 2000; display: none; align-items: center; justify-content: center; padding: 2rem; background: rgba(5,5,9,0.92); backdrop-filter: blur(6px); cursor: zoom-out; }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 100%; max-height: 100%; border-radius: 12px; border: 1px solid var(--border); box-shadow: 0 20px 80px rgba(0,0,0,0.6); }
+    .lightbox-close { position: absolute; top: 1.25rem; right: 1.5rem; font-size: 0.8rem; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; }
+    .project-card:not(.featured) .project-img-placeholder { height: 280px; }
+    .p5 { background: linear-gradient(135deg, #2A0A1E, #7A1F4F); }
+    .p6 { background: linear-gradient(135deg, #0A2030, #0E5A7A); }
+    .p7 { background: linear-gradient(135deg, #1A1405, #7A5A10); }
+    #process { background: var(--bg); }
+    #skills { background: var(--bg2); }
+    #projects { background: var(--bg) !important; }
+    #contact { background: var(--bg2); }
+    .process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+    .process-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; transition: border-color 0.2s, transform 0.2s; }
+    .process-card:hover { border-color: var(--cyan); transform: translateY(-3px); }
+    .process-num { font-family: 'Syne', sans-serif; font-size: 2rem; font-weight: 800; color: var(--cyan); line-height: 1; margin-bottom: 0.75rem; }
+    .process-title { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1.05rem; margin-bottom: 0.4rem; }
+    .process-card p { font-size: 0.85rem; color: var(--muted); line-height: 1.65; }
+    .tag-vibe { background: rgba(6,182,212,0.1); color: var(--cyan); border-color: rgba(6,182,212,0.3); }
+    .vibe-note { display: flex; gap: 0.85rem; align-items: flex-start; background: rgba(6,182,212,0.06); border: 1px solid rgba(6,182,212,0.25); border-radius: 12px; padding: 1rem 1.25rem; margin: 1.5rem 0 0; font-size: 0.88rem; color: var(--muted); line-height: 1.7; }
+    .vibe-note strong { color: var(--text); }
+    .vibe-note .vibe-ico { font-size: 1.3rem; line-height: 1.4; }
+    .skills-note { max-width: 760px; margin: -2.5rem 0 2.5rem; }
+    .projects-note { max-width: 760px; margin: -2.5rem 0 2.5rem; }
+
     /* CONTACT */
     #contact { text-align: center; }
     .contact-inner { max-width: 600px; margin: 0 auto; }
@@ -147,7 +196,7 @@
     @keyframes musicPulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.06); } }
 
     /* FOOTER */
-    footer { border-top: 1px solid var(--border); padding: 2rem 4rem; display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: var(--muted); }
+    footer { border-top: 1px solid var(--border); padding: 2rem 7rem 2rem 4rem; display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: var(--muted); }
 
     /* ANIMATIONS */
     .fade-up { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s ease; }
@@ -157,10 +206,11 @@
       nav { padding: 1.25rem 1.5rem; }
       .nav-links { gap: 1.25rem; }
       #hero, section { padding: 5rem 1.5rem; }
-      #hero { padding-top: 0; }
+      #hero { padding-top: 7rem; padding-bottom: 5rem; }
       .hero-scroll { left: 1.5rem; bottom: 1.5rem; }
       .about-grid { grid-template-columns: 1fr; gap: 3rem; }
       .skills-grid { grid-template-columns: repeat(2,1fr); }
+      .process-grid { grid-template-columns: repeat(2,1fr); }
       .projects-grid { grid-template-columns: 1fr; }
       .project-card.featured { grid-column: 1; display: block; }
       footer { flex-direction: column; gap: 1rem; text-align: center; padding: 2rem 1.5rem; }
@@ -169,7 +219,7 @@
 </head>
 <body>
 
-<audio id="bgMusic" loop preload="auto">
+<audio id="bgMusic" loop preload="none">
   <source src="Rockstar (Instrumental).mp3" type="audio/mpeg">
 </audio>
 <div class="cursor" id="cursor"></div>
@@ -180,6 +230,7 @@
   <a href="#hero" class="nav-logo">PE<span>.</span>dev</a>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
+    <li><a href="#process">Process</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#contact">Contact</a></li>
@@ -193,14 +244,14 @@
   <canvas id="particleCanvas" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;"></canvas>
 
   <div class="hero-content">
-    <div class="hero-tag">Available for Internship</div>
+    <div class="hero-tag">Vibecoder · Available for Internship</div>
     <h1 class="hero-name">
       <span class="line1">Prince Edrian</span>
       <span class="line2">Casem.</span>
     </h1>
     <p class="hero-desc">
-      Full-Stack Web Developer & 4th-year BSIT student from Pangasinan, Philippines.
-      I build real-world web applications using <strong style="color:var(--text);">PHP, Laravel & MySQL</strong>.
+      Vibecoder & 4th-year BSIT student from Pangasinan, Philippines.
+      I build real-world web applications by <strong style="color:var(--text);">vibecoding</strong>: directing AI with clear prompts, then testing and shipping the result in <strong style="color:var(--text);">PHP, Laravel & MySQL</strong>.
     </p>
     <div class="hero-btns">
       <a href="#projects" class="btn btn-primary">View My Work →</a>
@@ -220,10 +271,11 @@
   <div class="about-grid">
     <div class="about-text fade-up">
       <div class="section-label">About Me</div>
-      <h2 class="section-title">Developer with<br/>a purpose.</h2>
+      <h2 class="section-title">Vibecoder with<br/>a purpose.</h2>
       <p>I'm a 21-year-old developer from Flores, Umingan, Pangasinan, Philippines. I study Bachelor of Science in Information Technology at the <strong>University of Eastern Pangasinan</strong>.</p>
-      <p>I build <strong>full-stack web applications</strong> that solve real problems from booking systems and e-commerce stores to grade management systems. Every project I ship is production-quality with clean code and professional UI.</p>
-      <p>I'm also part of a team building <strong>SignSync</strong> an IoT sign language-to-speech translator aimed at bridging communication for the hearing-impaired community.</p>
+      <p>I'm a <strong>vibecoder</strong>. Every project on this portfolio, from booking systems and e-commerce stores to grade management systems, was built through <strong>vibecoding</strong>: I describe what I want in plain language, let AI write the code, then run it, test it, break it, and keep refining until it works and looks right.</p>
+      <div class="vibe-note"><span class="vibe-ico">🤖</span><div><strong>What vibecoding means for me:</strong> I'm not hiding it. AI writes most of the code, and I handle the ideas, the prompts, the design decisions, the testing, the debugging, and the deployment. My strength is knowing what to build and how to guide AI to build it well.</div></div>
+      <p style="margin-top:1rem;">I'm also part of a team behind <strong>SignSync</strong>, my capstone: an AI and IoT-based Filipino Sign Language gesture recognition system for SPED classrooms, aimed at bridging communication for the hearing-impaired community.</p>
       <div class="hero-btns" style="margin-top:2rem;">
         <a href="https://mail.google.com/mail/?view=cm&to=princeedriancasem@gmail.com&su=Hiring Inquiry" class="btn btn-primary">Hire Me</a>
         <a href="https://github.com/prince793" target="_blank" class="btn btn-ghost">GitHub Profile</a>
@@ -235,29 +287,48 @@
         <span class="photo-chip">Available for Internship</span>
       </div>
       <div class="about-stats">
-        <div class="stat-box"><div class="stat-num">3</div><div class="stat-label">Full-Stack Projects</div></div>
+        <div class="stat-box"><div class="stat-num">5</div><div class="stat-label">Vibecoded Projects</div></div>
         <div class="stat-box"><div class="stat-num">4th</div><div class="stat-label">Year BSIT Student</div></div>
-        <div class="stat-box"><div class="stat-num">6+</div><div class="stat-label">Languages & Frameworks</div></div>
+        <div class="stat-box"><div class="stat-num">6+</div><div class="stat-label">Languages & Frameworks I Vibecode With</div></div>
         <div class="stat-box"><div class="stat-num">PH</div><div class="stat-label">Pangasinan, Philippines</div></div>
       </div>
     </div>
   </div>
 </section>
 
+<!-- PROCESS -->
+<section id="process">
+  <div class="section-label fade-up">How I Build</div>
+  <h2 class="section-title fade-up">My vibecoding process.</h2>
+  <p class="section-sub fade-up">AI writes the code. I steer every build from the first idea to the live site.</p>
+  <div class="process-grid">
+    <div class="process-card fade-up"><div class="process-num">01</div><div class="process-title">Idea</div><p>I decide what to build, who it is for, and what it should do, whether it's a class requirement, a client need, or my own project.</p></div>
+    <div class="process-card fade-up"><div class="process-num">02</div><div class="process-title">Prompt</div><p>I describe the features, the design, and the rules in plain language, and guide the AI step by step until the code takes shape.</p></div>
+    <div class="process-card fade-up"><div class="process-num">03</div><div class="process-title">Test & Debug</div><p>I run everything, click through every feature, report what breaks, and keep refining until it works and looks right.</p></div>
+    <div class="process-card fade-up"><div class="process-num">04</div><div class="process-title">Deploy</div><p>I put it online on platforms like Render, InfinityFree, and GitHub Pages so anyone can open it and try it.</p></div>
+  </div>
+</section>
+
 <!-- SKILLS -->
 <section id="skills">
   <div class="section-label fade-up">Tech Stack</div>
-  <h2 class="section-title fade-up">What I work with.</h2>
-  <p class="section-sub fade-up">Technologies and tools I use to build real-world applications.</p>
+  <h2 class="section-title fade-up">What I vibecode with.</h2>
+  <p class="section-sub fade-up">Technologies and tools behind the applications I build with AI.</p>
+  <div class="vibe-note skills-note fade-up"><span class="vibe-ico">💡</span><div>These are the stacks I work in through <strong>vibecoding</strong>. The labels show how comfortable I am directing AI, running, and debugging each one, not how much I hand-write from memory.</div></div>
   <div class="skills-grid">
-    <div class="skill-card fade-up"><span class="skill-icon">🐘</span><div class="skill-name">PHP</div><div class="skill-level">Primary Language</div><div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div></div>
-    <div class="skill-card fade-up"><span class="skill-icon">⚡</span><div class="skill-name">Laravel</div><div class="skill-level">Primary Framework</div><div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div></div>
-    <div class="skill-card fade-up"><span class="skill-icon">🗄️</span><div class="skill-name">MySQL</div><div class="skill-level">Database</div><div class="skill-bar"><div class="skill-fill" style="width:78%"></div></div></div>
-    <div class="skill-card fade-up"><span class="skill-icon">🟨</span><div class="skill-name">JavaScript</div><div class="skill-level">Frontend Logic</div><div class="skill-bar"><div class="skill-fill" style="width:72%"></div></div></div>
-    <div class="skill-card fade-up"><span class="skill-icon">🎨</span><div class="skill-name">HTML & CSS</div><div class="skill-level">Structure & Style</div><div class="skill-bar"><div class="skill-fill" style="width:88%"></div></div></div>
-    <div class="skill-card fade-up"><span class="skill-icon">🔷</span><div class="skill-name">C#</div><div class="skill-level">Unity / OOP</div><div class="skill-bar"><div class="skill-fill" style="width:65%"></div></div></div>
-    <div class="skill-card fade-up"><span class="skill-icon">🐙</span><div class="skill-name">Git & GitHub</div><div class="skill-level">Version Control</div><div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div></div>
-    <div class="skill-card fade-up"><span class="skill-icon">🎬</span><div class="skill-name">CapCut & Canva</div><div class="skill-level">Content & Design</div><div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div></div>
+    <div class="skill-card skill-featured fade-up"><span class="skill-icon">🤖</span><div class="skill-name">Vibecoding</div><div class="skill-level">Prompting, testing & AI-assisted development</div><span class="skill-pill pill-daily">Using daily</span></div>
+    <div class="skill-card fade-up"><span class="skill-icon">🐘</span><div class="skill-name">PHP</div><div class="skill-level">Primary Language</div><span class="skill-pill pill-daily">Using daily</span></div>
+    <div class="skill-card fade-up"><span class="skill-icon">⚡</span><div class="skill-name">Laravel</div><div class="skill-level">Primary Framework</div><span class="skill-pill pill-daily">Using daily</span></div>
+    <div class="skill-card fade-up"><span class="skill-icon">🗄️</span><div class="skill-name">MySQL</div><div class="skill-level">Database</div><span class="skill-pill pill-comfy">Comfortable</span></div>
+    <div class="skill-card fade-up"><span class="skill-icon">🟨</span><div class="skill-name">JavaScript</div><div class="skill-level">Frontend Logic</div><span class="skill-pill pill-comfy">Comfortable</span></div>
+    <div class="skill-card fade-up"><span class="skill-icon">🎨</span><div class="skill-name">HTML & CSS</div><div class="skill-level">Structure & Style</div><span class="skill-pill pill-daily">Using daily</span></div>
+    <div class="skill-card fade-up"><span class="skill-icon">🔷</span><div class="skill-name">C#</div><div class="skill-level">Unity / OOP</div><span class="skill-pill pill-learn">Learning</span></div>
+    <div class="skill-card fade-up"><span class="skill-icon">🐙</span><div class="skill-name">Git & GitHub</div><div class="skill-level">Version Control</div><span class="skill-pill pill-comfy">Comfortable</span></div>
+    <div class="skill-card fade-up"><span class="skill-icon">🎬</span><div class="skill-name">CapCut & Canva</div><div class="skill-level">Content & Design</div><span class="skill-pill pill-daily">Using daily</span></div>
+    <div class="skill-card fade-up"><span class="skill-icon">📱</span><div class="skill-name">Flutter</div><div class="skill-level">Mobile & Web Apps</div><span class="skill-pill pill-comfy">Comfortable</span></div>
+    <div class="skill-card fade-up"><span class="skill-icon">🔥</span><div class="skill-name">Firebase</div><div class="skill-level">Auth, Database & Backend</div><span class="skill-pill pill-comfy">Comfortable</span></div>
+    <div class="skill-card fade-up"><span class="skill-icon">📡</span><div class="skill-name">Android & IoT</div><div class="skill-level">Mobile + Hardware</div><span class="skill-pill pill-learn">Learning</span></div>
+    <div class="skill-card fade-up"><span class="skill-icon">🧠</span><div class="skill-name">MediaPipe</div><div class="skill-level">AI Gesture Recognition</div><span class="skill-pill pill-learn">Learning</span></div>
   </div>
 </section>
 
@@ -265,65 +336,84 @@
 <section id="projects">
   <div class="section-label fade-up">Portfolio</div>
   <h2 class="section-title fade-up">Things I've built.</h2>
-  <p class="section-sub fade-up">Full-stack web applications built from scratch using Laravel, PHP, and MySQL.</p>
+  <p class="section-sub fade-up">Web and mobile apps vibecoded with AI using Laravel, PHP, MySQL, Flutter, and Firebase.</p>
+  <div class="vibe-note projects-note fade-up"><span class="vibe-ico">🤖</span><div><strong>Every project below is vibecoded.</strong> I came up with the idea, wrote the prompts, directed the design, tested every feature, fixed the bugs, and deployed it. AI wrote the code.</div></div>
 
   <div class="projects-grid">
     <div class="project-card featured fade-up">
-      <div class="project-img-placeholder p1">🏢</div>
+      <button type="button" class="project-shot" aria-label="Enlarge signsync screenshot"><img src="screenshots/signsync.webp" alt="SignSync website hero showing the hand landmark gesture detection visual" loading="lazy"></button>
+      <div class="project-body">
+        <div class="wip-badge">🎓 Capstone Project</div>
+        <div class="project-tags">
+          <span class="tag">AI</span><span class="tag">IoT</span><span class="tag">MediaPipe</span><span class="tag">Android</span><span class="tag">Firebase</span><span class="tag tag-vibe">Vibecoded</span>
+        </div>
+        <div class="project-title">SignSync: Filipino Sign Language Recognition</div>
+        <p class="project-desc">My capstone: an AI and IoT-based Filipino Sign Language gesture recognition system for SPED classrooms at Urdaneta I Central School. Built with a team. I handle the website, powered by MediaPipe Tasks Vision, while my groupmates build the Android app.</p>
+        <div class="project-links">
+          <a href="https://prince793.github.io/signsync-website/" target="_blank" class="project-link">🌐 Visit Website</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card fade-up">
+      <button type="button" class="project-shot" aria-label="Enlarge bizbook screenshot"><img src="screenshots/bizbook.webp" alt="BizBook homepage hero with the Book the Right Service headline" loading="lazy"></button>
       <div class="project-body">
         <div class="project-tags">
-          <span class="tag">Laravel 12</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Blade</span>
+          <span class="tag">Laravel 12</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Blade</span><span class="tag tag-vibe">Vibecoded</span>
         </div>
-        <div class="project-title">BizBook — Business Website & Appointment System</div>
+        <div class="project-title">BizBook: Business Website & Appointment System</div>
         <p class="project-desc">A full-stack business website with a complete online appointment booking system. Features a public-facing site with Services, About, and Contact pages, plus a secure admin dashboard for managing bookings with pending, confirmed, and cancelled status workflows.</p>
         <div class="project-links">
           <a href="https://github.com/prince793/bizbook" target="_blank" class="project-link">🐙 GitHub</a>
+          <button type="button" class="project-link" data-open-shot>📸 Screenshot</button>
         </div>
       </div>
     </div>
 
     <div class="project-card fade-up">
-      <div class="project-img-placeholder p2">🛍️</div>
+      <button type="button" class="project-shot" aria-label="Enlarge shopwave screenshot"><img src="screenshots/shopwave.webp" alt="ShopWave storefront hero with featured products" loading="lazy"></button>
       <div class="project-body">
         <div class="project-tags">
-          <span class="tag">Laravel 12</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Session Cart</span>
+          <span class="tag">PHP</span><span class="tag">MySQL (PDO)</span><span class="tag">PayPal API</span><span class="tag">Vanilla JS</span><span class="tag tag-vibe">Vibecoded</span>
         </div>
-        <div class="project-title">ShopWave — E-Commerce Store</div>
-        <p class="project-desc">A complete e-commerce platform with product listing, category filters, session-based shopping cart, and checkout with COD & GCash payment options. Admin panel tracks revenue, orders, products, and categories.</p>
+        <div class="project-title">ShopWave: E-Commerce Store</div>
+        <p class="project-desc">A complete e-commerce platform in plain PHP and MySQL (no framework) with a dark, modern storefront: product listing, product details, cart, checkout with PayPal, and customer accounts. The admin panel manages products, categories, and orders with a dashboard.</p>
         <div class="project-links">
           <a href="https://github.com/prince793/shopwave" target="_blank" class="project-link">🐙 GitHub</a>
+          <a href="https://shopwave-casem.freehosting.dev/index.php?i=1" target="_blank" rel="noopener" class="project-link">🌐 Live Demo</a>
         </div>
       </div>
     </div>
 
     <div class="project-card fade-up">
-      <div class="project-img-placeholder p3">📊</div>
+      <button type="button" class="project-shot" aria-label="Enlarge gradetrack screenshot"><img src="screenshots/gradetrack.webp" alt="GradeTrack admin dashboard with student statistics and recent grades" loading="lazy"></button>
       <div class="project-body">
         <div class="project-tags">
-          <span class="tag">Laravel 12</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Dual Auth</span>
+          <span class="tag">Laravel 12</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Dual Auth</span><span class="tag tag-vibe">Vibecoded</span>
         </div>
-        <div class="project-title">GradeTrack — Grade Management System</div>
+        <div class="project-title">GradeTrack: Grade Management System</div>
         <p class="project-desc">A dual-portal grade management system with separate admin and student logins. Auto-computes final grades using Midterm (40%) + Finals (60%). Features student reports, GPA tracking, subject management, and full grade history.</p>
         <div class="project-links">
           <a href="https://github.com/prince793/gradetrack" target="_blank" class="project-link">🐙 GitHub</a>
+          <button type="button" class="project-link" data-open-shot>📸 Screenshot</button>
         </div>
       </div>
     </div>
 
     <div class="project-card fade-up">
-      <div class="project-img-placeholder p4">🤟</div>
+      <div class="project-img-placeholder p5">💞</div>
       <div class="project-body">
-        <div class="wip-badge">⚡ In Progress</div>
         <div class="project-tags">
-          <span class="tag">IoT</span><span class="tag">Embedded Systems</span><span class="tag">PHP</span><span class="tag">Team Project</span>
+          <span class="tag">Flutter</span><span class="tag">Firebase</span><span class="tag">WebRTC</span><span class="tag tag-vibe">Vibecoded</span>
         </div>
-        <div class="project-title">SignSync — IoT Sign Language Translator</div>
-        <p class="project-desc">A team-built IoT device that converts sign language gestures into spoken speech in real time. Designed to bridge communication gaps for the hearing-impaired community. Currently in active development.</p>
+        <div class="project-title">twogether: Couples App</div>
+        <p class="project-desc">A couples app built with Flutter and Firebase. Partners share a pet named Mochi that they can rename and change species, send each other virtual hugs, chat in real time, and make voice calls with WebRTC.</p>
         <div class="project-links">
-             <a href="https://prince793.github.io/signsync-website/" target="_blank" class="project-link">🌐 Visit Website</a>
+          <a href="https://github.com/prince793/twogether" target="_blank" class="project-link">🐙 GitHub</a>
         </div>
       </div>
     </div>
+
   </div>
 </section>
 
@@ -332,7 +422,7 @@
   <div class="contact-inner">
     <div class="section-label fade-up" style="justify-content:center;">Contact</div>
     <h2 class="section-title fade-up">Let's work<br/>together.</h2>
-    <p class="section-sub fade-up" style="margin:0 auto 1rem;text-align:center;">I'm actively looking for internship opportunities and freelance projects. Open to remote or on-site roles in the Philippines.</p>
+    <p class="section-sub fade-up" style="margin:0 auto 1rem;text-align:center;">I'm a vibecoder actively looking for internship opportunities and freelance projects. Open to remote or on-site roles in the Philippines.</p>
     <a href="https://mail.google.com/mail/?view=cm&to=princeedriancasem@gmail.com&su=Hiring Inquiry" class="contact-email fade-up">princeedriancasem@gmail.com</a>
     <div class="social-links fade-up">
       <a href="https://github.com/prince793" target="_blank" class="social-link">🐙 GitHub</a>
@@ -347,12 +437,15 @@
   </div>
 </section>
 
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview"><span class="lightbox-close">Close ✕</span><img id="lightboxImg" alt=""/></div>
+
 <!-- MUSIC BUTTON -->
 <button class="music-btn" id="musicBtn" aria-label="Toggle music" title="Toggle background music">🔇</button>
 
 <!-- FOOTER -->
 <footer>
-  <span>© 2026 Prince Edrian P. Casem — Built with HTML, CSS & JavaScript</span>
+  <span>© 2026 Prince Edrian P. Casem | Built with HTML, CSS & JavaScript, vibecoded with AI</span>
   <span style="color:var(--blue);">Pangasinan, Philippines 🇵🇭</span>
 </footer>
 
@@ -442,6 +535,15 @@
 
   window.addEventListener('resize', resizeCanvas);
   resizeCanvas();
+
+  // Screenshot lightbox
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightboxImg');
+  function openShot(img) { lbImg.src = img.src; lbImg.alt = img.alt; lb.classList.add('open'); }
+  document.querySelectorAll('.project-shot').forEach(b => b.addEventListener('click', () => openShot(b.querySelector('img'))));
+  document.querySelectorAll('[data-open-shot]').forEach(b => b.addEventListener('click', () => openShot(b.closest('.project-card').querySelector('.project-shot img'))));
+  lb.addEventListener('click', () => lb.classList.remove('open'));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
 
   // Music button
 const musicBtn = document.getElementById('musicBtn');
